@@ -49,7 +49,7 @@ function EmployerDashboard() {
       // ==========================================
 
       const res = await axios.get(
-        "http://https://jobboard-server-xpds.onrender.com/api/jobs/employer",
+        "https://jobboard-server-xpds.onrender.com/api/jobs/employer",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -71,7 +71,7 @@ function EmployerDashboard() {
         try {
           const applicationRes =
             await axios.get(
-              `http://https://jobboard-server-xpds.onrender.com/api/applications/job/${job._id}`,
+              `https://jobboard-server-xpds.onrender.com/api/applications/job/${job._id}`,
               {
                 headers: {
                   Authorization: `Bearer ${token}`,
@@ -197,7 +197,7 @@ function EmployerDashboard() {
       }
 
       await axios.put(
-        `http://https://jobboard-server-xpds.onrender.com/api/jobs/${editingJob._id}`,
+        `https://jobboard-server-xpds.onrender.com/api/jobs/${editingJob._id}`,
         {
           title: form.title,
           company: form.company,
@@ -271,7 +271,7 @@ function EmployerDashboard() {
       }
 
       await axios.delete(
-        `http://https://jobboard-server-xpds.onrender.com/api/jobs/${jobId}`,
+        `https://jobboard-server-xpds.onrender.com/api/jobs/${jobId}`,
         {
           headers: {
             Authorization:
