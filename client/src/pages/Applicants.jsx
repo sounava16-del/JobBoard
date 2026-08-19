@@ -40,7 +40,7 @@ function Applicants() {
       // ==========================================
 
       const jobResponse = await axios.get(
-        `http://localhost:5000/api/jobs/${jobId}`
+        `http://https://jobboard-server-xpds.onrender.com/api/jobs/${jobId}`
       );
 
       setJob(jobResponse.data);
@@ -52,7 +52,7 @@ function Applicants() {
 
       const applicationResponse =
         await axios.get(
-          `http://localhost:5000/api/applications/job/${jobId}`,
+          `http://https://jobboard-server-xpds.onrender.com/api/applications/job/${jobId}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -139,7 +139,7 @@ function Applicants() {
       );
 
       await axios.put(
-        `http://localhost:5000/api/applications/${applicationId}/status`,
+        `http://https://jobboard-server-xpds.onrender.com/api/applications/${applicationId}/status`,
         {
           status,
         },
@@ -415,7 +415,7 @@ function Applicants() {
                         {application.resume && (
 
                           <a
-                            href={`http://localhost:5000/uploads/${application.resume}`}
+                            href={`http://https://jobboard-server-xpds.onrender.com/uploads/${application.resume}`}
                             target="_blank"
                             rel="noreferrer"
                             className="text-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-semibold"

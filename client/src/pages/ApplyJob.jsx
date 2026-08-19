@@ -233,7 +233,7 @@ function ApplyJob() {
 
       const response =
         await axios.post(
-          `http://localhost:5000/api/applications/${id}`,
+          `http://https://jobboard-server-xpds.onrender.com/api/applications/${id}`,
           data,
           {
             headers: {

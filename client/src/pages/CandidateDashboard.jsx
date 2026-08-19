@@ -43,7 +43,7 @@ function CandidateDashboard() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/applications/user",
+        "http://https://jobboard-server-xpds.onrender.com/api/applications/user",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -84,7 +84,7 @@ function CandidateDashboard() {
       }
 
       const response = await axios.get(
-        "http://localhost:5000/api/auth/profile",
+        "http://https://jobboard-server-xpds.onrender.com/api/auth/profile",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -140,7 +140,7 @@ function CandidateDashboard() {
       setSavingProfile(true);
 
       const response = await axios.put(
-        "http://localhost:5000/api/auth/profile",
+        "http://https://jobboard-server-xpds.onrender.com/api/auth/profile",
         {
           name: profile.name,
           phone: profile.phone,
@@ -263,7 +263,7 @@ function CandidateDashboard() {
       data.append("resume", resumeFile);
 
       const response = await axios.post(
-        "http://localhost:5000/api/auth/resume",
+        "http://https://jobboard-server-xpds.onrender.com/api/auth/resume",
         data,
         {
           headers: {
@@ -321,7 +321,7 @@ function CandidateDashboard() {
       setDeletingResume(true);
 
       await axios.delete(
-        "http://localhost:5000/api/auth/resume",
+        "http://https://jobboard-server-xpds.onrender.com/api/auth/resume",
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -648,7 +648,7 @@ function CandidateDashboard() {
                     <div className="flex gap-3">
 
                       <a
-                        href={`http://localhost:5000/uploads/${profile.resume}`}
+                        href={`http://https://jobboard-server-xpds.onrender.com/uploads/${profile.resume}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg font-semibold"

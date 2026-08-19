@@ -18,7 +18,7 @@ function Home() {
       setLoading(true);
 
       const res = await axios.get(
-        "http://localhost:5000/api/jobs"
+        "http://https://jobboard-server-xpds.onrender.com/api/jobs"
       );
 
       setJobs(res.data);
